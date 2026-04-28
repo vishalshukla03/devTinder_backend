@@ -1,0 +1,26 @@
+{
+  "name": "expresspractice",
+  "version": "1.0.0",
+  "description": "Learn and try",
+  "keywords": [
+    "node.js",
+    "javascript",
+    "express.js"
+  ],
+  "license": "ISC",
+  "author": "vishal shukla",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cookie-parser": "^1.4.7",
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "mongoose": "^9.2.1",
+    "validator": "^13.15.26"
+  }
+}
